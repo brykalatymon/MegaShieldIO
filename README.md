@@ -1,8 +1,8 @@
-# ArduShield: I/O shield for a behavioral experiment rig
+# MegaShieldIO: I/O shield for a behavioral experiment rig
 
 A custom **Arduino Mega 2560 shield** that replaced a breadboard prototype driving a behavioral neuroscience experiment. It puts every actuator, sync output and sensor of the setup on one compact, reliable board powered from a single 12 V input.
 
-Designed in **EasyEDA**, then manufactured and SMD-assembled by **JLCPCB**. Built during my internship at <!-- TODO: dokładna nazwa instytutu / pracowni --> Polish Academy of Sciences (PAN), Warsaw.
+Designed in **EasyEDA**, then manufactured and SMD-assembled by **JLCPCB**. Built during my internship at the **Nencki Institute of Experimental Biology**, Polish Academy of Sciences (PAN), Warsaw.
 
 ![3D render of the shield](docs/img/pcb-3d.png)
 
@@ -49,7 +49,7 @@ The experiment was already running, but on a **breadboard**. That setup was unre
 |---|---|
 | Target board | Arduino Mega 2560 (shield form factor) |
 | Input voltage | 12 V DC |
-| PCB | <!-- TODO: liczba warstw -->-layer, <!-- TODO: wymiary --> mm |
+| PCB | 2-layer, 101.3 × 53.3 mm |
 | Components | 10× MOSFET, 4× Schottky diode, 32 SMD resistors, 5× BNC, 1× trimmer |
 | Assembly | JLCPCB SMT + hand-soldered THT |
 
@@ -87,9 +87,6 @@ docs/img/              photos and renders
 
 I received a working but fault-prone breadboard setup. Everything after that was my own work: gathering requirements from the existing prototype, schematic and component selection, PCB layout, ordering from JLCPCB, hand-soldering and testing on the bench.
 
-<!-- Opcjonalnie: ## What I learned / What I'd improve, 2–4 punkty -->
+## License
 
-## Acknowledgements & license
-
-Thanks to <!-- TODO: opiekun / pracownia --> for the opportunity and support.
-Hardware released under <!-- TODO: np. CERN-OHL-P-2.0 lub MIT -->.
+Released under the [MIT License](LICENSE).
